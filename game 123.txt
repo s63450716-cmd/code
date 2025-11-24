@@ -1,0 +1,36 @@
+import pygame
+
+# 1. Initialize Pygame
+pygame.init()
+
+# 2. Set up the display window (width, height)
+screen_width = 800
+screen_height = 600
+screen = pygame.display.set_mode((screen_width, screen_height))
+pygame.display.set_caption("My First Pygame Window")
+
+# Define colors (RGB values)
+BLUE = (0, 0, 255)
+WHITE = (255, 255, 255)
+
+# 3. The main game loop
+running = True
+while running:
+    # 4. Handle events
+    for event in pygame.event.get():
+        if event.type == pygame.QUIT:
+            running = False # Stop the loop if the user closes the window
+
+    # 5. Game logic goes here (e.g., movement, collision detection)
+
+    # 6. Drawing
+    screen.fill(BLUE) # Fill the screen with blue
+
+    # Draw a white circle
+    pygame.draw.circle(screen, WHITE, (screen_width // 2, screen_height // 2), 50)
+
+    # 7. Update the display
+    pygame.display.update()
+
+# 8. Quit Pygame
+pygame.quit()
